@@ -89,3 +89,7 @@ Released under the MIT License. See [LICENSE](LICENSE) for details.
 
 - Prof. S. Rangan’s MATLAB 5G Toolbox tutorials (NYU Tandon, Spring 2025)  
 - MathWorks documentation for 5G Toolbox, Phased Array Toolbox, and Deep Learning Toolbox  
+
+## Research continuation
+
+This repo is preserved as the **original ECE 6023 academic project**. The productionized research continuation lives in [ReadyGary](https://github.com/gunnchOS3k/readygary-6g-beam-selection) and the [7GC Digital Twin Program](https://github.com/gunnchOS3k/7gc-digital-twin).
